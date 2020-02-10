@@ -10,6 +10,7 @@
 | `updated_at`      | datetime  | not null                  |
 | `joined_channels` | array     |                           |
 | `joined_dms`      | array     |                           |
+| `created_channels`| array     |                           |
 
 + index on `username, unique: true`
 + index on `email, unique: true`

@@ -23,5 +23,5 @@
 | `channel_id`      | integer   | not null                  |
 | `user_id`         | integer   | not null                  | 
 
-+ index on [`channel_id`, `user_id`]
++ index on `[channel_id, user_id], unique: true`
 

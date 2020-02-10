@@ -22,8 +22,8 @@
 | `id`              | integer   | not null, primary key                 |
 | `name`            | string    | not null                              | 
 | `description`     | string    |                                       | 
-| `access_type`     | string    | not null, public (default) or private | 
-| `created_by`      | objectId  | not null                              |
+| `accessType`      | string    | not null, public (default) or private | 
+| `createdBy`       | objectId  | not null                              |
 | `channel_members` | array     |                                       |  
 | `channel_messages`| array     |                                       |        
 

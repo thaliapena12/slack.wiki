@@ -24,8 +24,8 @@
 | `description`     | string    |                                       | 
 | `accessType`      | string    | not null, public (default) or private | 
 | `createdBy`       | objectId  | not null                              |
-| `channel_members` | array     |                                       |  
-| `channel_messages`| array     |                                       |        
+| `channelMembers`  | array     |                                       |  
+| `channelMessages` | array     |                                       |        
 
 + index on `created_by, unique: true`
 + index on `name, unique: true`
